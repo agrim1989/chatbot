@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Your documents and their indexes
+doc/*
+!doc/.gitkeep
+faiss_index*/
